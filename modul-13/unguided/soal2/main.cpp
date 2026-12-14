@@ -5,10 +5,6 @@
 using namespace std;
 
 address createData(string nama, string nim, char jenis_kelamin, float ipk) {
-    /**
-     * PR : mengalokasikan sebuah elemen list dengan info sesuai input
-     * FS : address P menunjuk elemen dengan info sesuai input
-     */
     infotype x;
     address P;
     x.nama = nama;
