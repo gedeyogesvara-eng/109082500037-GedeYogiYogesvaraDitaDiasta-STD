@@ -904,7 +904,15 @@ int main()
 #### Output Guided 1 :
 
 ##### Output
-![Output Guided 1](https://github.com/gedeyogesvara-eng/109082500037-GedeYogiYogesvaraDitaDiasta-STD/raw/main/modul-13/img/guided1.png)
+![Output Guided 1 Bagian 1](https://github.com/gedeyogesvara-eng/109082500037-GedeYogiYogesvaraDitaDiasta-STD/raw/main/modul-13/img/guided1.png)
+
+![Output Guided 1 Bagian 2](https://github.com/gedeyogesvara-eng/109082500037-GedeYogiYogesvaraDitaDiasta-STD/raw/main/modul-13/img/guided2.png)
+
+![Output Guided 1 Bagian 3](https://github.com/gedeyogesvara-eng/109082500037-GedeYogiYogesvaraDitaDiasta-STD/raw/main/modul-13/img/guided3.png)
+
+![Output Guided 1 Bagian 4](https://github.com/gedeyogesvara-eng/109082500037-GedeYogiYogesvaraDitaDiasta-STD/raw/main/modul-13/img/guided4.png)
+
+![Output Guided 1 Bagian 5](https://github.com/gedeyogesvara-eng/109082500037-GedeYogiYogesvaraDitaDiasta-STD/raw/main/modul-13/img/guided5.png)
 
 penjelasan singkat guided 1
 Guided ini memakai multi linked list untuk menu restoran. List induknya berisi kategori makanan dan list anaknya berisi menu di tiap kategori, dua-duanya doubly linked list. Di main dibuat tiga kategori, Makanan Berat, Minuman, dan Dessert, lalu tiap kategori diisi menu, misalnya Makanan Berat isinya Nasi Goreng Spesial dan Ayam Bakar Madu. Setelah dites cari berdasarkan ID, datanya diupdate: Dessert diganti jadi Makanan Penutup, dan Nasi Goreng Spesial jadi Nasgor Gila dengan harga 28000. Terakhir Jus Alpukat dihapus pakai deleteFirstChild dan kategori terakhir dihapus pakai deleteLastParent. Puding Coklat ikut terhapus lewat hapusListAnak, jadi di tampilan akhir tinggal Makanan Berat dan Minuman.
@@ -1674,7 +1682,11 @@ int main() {
 #### Output Unguided 1 :
 
 ##### Output
-![Output Unguided 1](https://github.com/gedeyogesvara-eng/109082500037-GedeYogiYogesvaraDitaDiasta-STD/raw/main/modul-13/img/soal1.png)
+![Output Unguided 1 Bagian 1](https://github.com/gedeyogesvara-eng/109082500037-GedeYogiYogesvaraDitaDiasta-STD/raw/main/modul-13/img/soal1.png)
+
+![Output Unguided 1 Bagian 2](https://github.com/gedeyogesvara-eng/109082500037-GedeYogiYogesvaraDitaDiasta-STD/raw/main/modul-13/img/soal1.2.png)
+
+![Output Unguided 1 Bagian 3](https://github.com/gedeyogesvara-eng/109082500037-GedeYogiYogesvaraDitaDiasta-STD/raw/main/modul-13/img/soal1.3.png)
 
 penjelasan unguided 1
 Header multilist.h dari modul tidak bisa langsung dicompile, jadi ada yang saya ubah. Info di elemen_list_induk saya ganti jadi infotypeinduk, parameter list di printInfo dan nbList saya ganti jadi listinduk, dan saya tambah #define boolean bool karena tipe boolean tidak dikenal di C++. Induk dan anak sama-sama doubly linked list berisi integer, dan di alokasi list anak dari induk baru langsung dikosongkan pakai CreateListAnak.
@@ -1951,7 +1963,9 @@ int main() {
 #### Output Unguided 2 :
 
 ##### Output
-![Output Unguided 2](https://github.com/gedeyogesvara-eng/109082500037-GedeYogiYogesvaraDitaDiasta-STD/raw/main/modul-13/img/soal2.png)
+![Output Unguided 2 Bagian 1](https://github.com/gedeyogesvara-eng/109082500037-GedeYogiYogesvaraDitaDiasta-STD/raw/main/modul-13/img/soal2.png)
+
+![Output Unguided 2 Bagian 2](https://github.com/gedeyogesvara-eng/109082500037-GedeYogiYogesvaraDitaDiasta-STD/raw/main/modul-13/img/soal2.2.png)
 
 penjelasan unguided 2
 ADT di soal cuma punya First dan pointer next, jadi yang saya buat singly circular linked list, walaupun di modul tertulis implementasi ADT Doubly Linked list. Infonya struct mahasiswa berisi nama, nim, jenis kelamin, dan ipk. Karena tidak ada pointer last, insertFirst dan insertLast harus cari elemen terakhir dulu pakai while sampai next-nya First. Kalau list masih kosong, elemen baru menunjuk ke dirinya sendiri. Di deleteFirst, deleteLast, dan deleteAfter, list kosong dan list yang isinya cuma satu dicek dulu, dan deleteAfter memindahkan First kalau Prec-nya elemen terakhir. findElm dan printInfo pakai do-while yang berhenti waktu pointernya balik ke First.
